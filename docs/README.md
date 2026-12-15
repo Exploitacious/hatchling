@@ -15,7 +15,7 @@
 | ------------------- | ------------------------------------- | ----------------- |
 | Runbook             | Things a developer does on demand     | _none yet_        |
 | Lifecycle deep-dive | End-to-end walkthrough of a subsystem | _none yet_        |
-| Backlog             | Unscoped + scoped future work         | `IDEAS.md`        |
+| Backlog             | Unscoped + scoped future work         | Linear (label `hatchling`) |
 
 As the project grows, deep-dives (provider-adapter internals, the conversation
 state machine, the export pipeline) land here and get a row above. Each new doc
